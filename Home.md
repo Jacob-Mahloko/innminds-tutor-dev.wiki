@@ -4,19 +4,50 @@
 
 ### Overview
 
-### functional requirement
+### components and functional requirement
 
-### components
+**1. Authentication and authorisation management**
+  * user can register through admin
+  * user can log into innminds webapp
+  * user can access their unique profile
+
+**2. User/Profile management**
+ * user can access their personal preferences
+ * user can update their personal information
+ * user can deactivate their profile
+ 
+**3. Grading subsystem**
+ * user able to see their marks
+ * tutor able to upload grades
+ * student can get a progress result
+
+**4. communication/chat subsystem**
+student
+ * user able to send and receive from community of the subject they enrolled in
+ * user can directly message the tutor involved with the subject
+ * submit feedback on the lessons
+
+tutor 
+ * send and receive message in community of their subject
+ * send and receive message to/from student
+ * announce of any new content
+
+**5. lesson management subsystem**
+ * student able to attend classes
+ * student able to download classes pdf notes
+ * student able to download past papers and extra resources
+ * submit homework
+
+ * tutor can upload youtube video
+ * tutor can upload pdf of the lesson
+ * tutor can review homework
+ * tutor can upload homework
+
+**6. Request subsystem**
 
 ### use case diagrams
 
 ### architecture diagram
-
-# Requirements
-
-* Student
-* tutor
-* admin
 
 # Design
 
