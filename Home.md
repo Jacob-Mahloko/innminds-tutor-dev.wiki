@@ -2,6 +2,20 @@ Welcome to the innminds-tutor-dev wiki!
 
 Agile methodology followed
 
+# Documentation
+
+## Software Requirement Specification
+
+### Overview
+
+### functional requirement
+
+### components
+
+### use case diagrams
+
+### architecture diagram
+
 # Requirements
 
 * Student
