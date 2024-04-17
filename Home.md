@@ -1,7 +1,3 @@
-Welcome to the innminds-tutor-dev wiki!
-
-Agile methodology followed
-
 # Documentation
 
 ## Software Requirement Specification
