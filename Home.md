@@ -4,6 +4,8 @@
 
 ### Overview
 
+Innminds is a cutting-edge tutoring platform designed to revolutionize the way students learn and excel in their academic pursuits. With a user-friendly interface and powerful features, our application connects students with experienced tutors, providing personalized learning experiences tailored to their individual needs.
+
 ### components and functional requirement
 
 **1. Authentication and authorisation management**
@@ -22,6 +24,7 @@
  * student can get a progress result
 
 **4. communication/chat subsystem**
+
 student
  * user able to send and receive from community of the subject they enrolled in
  * user can directly message the tutor involved with the subject
@@ -33,10 +36,15 @@ tutor
  * announce of any new content
 
 **5. lesson management subsystem**
+
+student
+
  * student able to attend classes
  * student able to download classes pdf notes
  * student able to download past papers and extra resources
  * submit homework
+
+tutor 
 
  * tutor can upload youtube video
  * tutor can upload pdf of the lesson
@@ -44,6 +52,14 @@ tutor
  * tutor can upload homework
 
 **6. Request subsystem**
+
+ * student can log a request for any personal information they would like to change
+ * tutor can log a request for any details to be added or edited
+
+**7. Subject Management**
+
+ * tutor able to add and edit subject
+ * tutor to delete subject
 
 ### use case diagrams
 
